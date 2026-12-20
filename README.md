@@ -1,4 +1,4 @@
-## ISRAVEL Y (25018187)
+
 
 # 1. Conditional Statements in Python: Even or Odd Checker
 
@@ -14,7 +14,7 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
-```py
+```
 a=int(input())
 if a%2==0:
     print("EVEN")
@@ -22,8 +22,8 @@ else:
     print("ODD")
 ```
 ## Output
-<img width="237" height="177" alt="image" src="https://github.com/user-attachments/assets/8b860266-ebdc-4b3f-84c2-b0b52b1333be" />
-<img width="276" height="173" alt="image" src="https://github.com/user-attachments/assets/4303552e-c3e9-4cc2-8b00-ef8fb1a0fad6" />
+<img width="215" height="65" alt="image" src="https://github.com/user-attachments/assets/ed8bb797-9efd-49e1-ae0c-ed879944ddad" />
+
 
 ## Result
 Successfully wrote a Python program to check whether the given number is **even** or **odd** using `if...else` statements.
@@ -45,7 +45,7 @@ To write a Python program that evaluates and prints the results of boolean and a
 8. Print the value of `d` with the label "d:".
 
 ## 💻 Program
-```py
+```
 a=0==True
 b=False==False 
 c=True+True
@@ -56,7 +56,8 @@ print("c:",c)
 print("d:",d)
 ```
 ## Output
-<img width="337" height="230" alt="image" src="https://github.com/user-attachments/assets/f6d799a2-91be-421b-be64-a5d6b56a6619" />
+<img width="125" height="110" alt="image" src="https://github.com/user-attachments/assets/9aba4dc8-43cf-42d1-9a1d-54fde9ccc11f" />
+
 
 ## Result
 Successfully wrote a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
@@ -72,14 +73,13 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 2. Print the character `'a'`.
 
 ## 🧾 Program
-```py
-x='T'
-y='a'
-print(x)
-print(y)
+```
+print("T")
+print("A")
 ```
 ## Output
-<img width="93" height="147" alt="image" src="https://github.com/user-attachments/assets/32b27cd5-d615-4715-be2b-cc281b4bf945" />
+<img width="185" height="80" alt="image" src="https://github.com/user-attachments/assets/5fa5d904-36c9-48f5-b6fd-fb8ad5586221" />
+
 
 ## Result
 Successfully wrote a Python program that prints the characters `'T'` and `'a'` using character literals.
@@ -98,16 +98,21 @@ To write a Python program that reads two integers, creates a complex number usin
 6. Print the imaginary part of `x` using `x.imag`.
 
 ## 💻 Program
-```py
-a=int(input())
-b=int(input())
-x=complex(a,b)
-print(x)
-print(float(x.real))
-print(float(x.imag))
+```
+a = int(input("Enter the real part: "))
+
+b = int(input("Enter the imaginary part: "))
+
+x = complex(a, b)
+
+print("Complex number:", x)
+
+print("Real part:", x.real)
+
+print("Imaginary part:", x.imag)
 ```
 ## Output
-<img width="462" height="306" alt="image" src="https://github.com/user-attachments/assets/3b99b238-0dd4-42d4-a9d2-5b1412586ebd" />
+<img width="266" height="142" alt="image" src="https://github.com/user-attachments/assets/4f761d99-2ab7-40bd-8f76-4698822a1894" />
 
 ## Result
 Successfully wrote a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
@@ -124,12 +129,13 @@ To write a Python program to read a string from the user and then print it.
 3. Print the value stored in the variable.
 
 ## 🧾 Program
-```py
-men_stepped_on_the_moon=int(input())
+```
+men_stepped_on_the_moon= input("Enter a string: ")
 print(men_stepped_on_the_moon)
 ```
 ## Output
-<img width="347" height="207" alt="image" src="https://github.com/user-attachments/assets/9dbd292a-5736-4618-b270-d9bcaf652fbe" />
+<img width="257" height="57" alt="image" src="https://github.com/user-attachments/assets/df9fd7b8-f764-4dcf-ad93-d5da4967bb54" />
+
 
 ## Result
 Successfully wrote a Python program to read a string from the user and then print it.
